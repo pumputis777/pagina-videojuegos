@@ -1,0 +1,21 @@
+:root {
+    --genre-color: #7B2FBE;
+    --genre-glow: rgba(123, 47, 190, 0.3);
+    --genre-dim: rgba(123, 47, 190, 0.1);
+}
+
+.genre-rpg .genre-title {
+    -webkit-text-stroke: 3px var(--genre-color);
+    color: transparent;
+    text-shadow: 0 0 40px rgba(123,47,190,0.5);
+}
+.genre-rpg .genre-line { background: var(--genre-color); box-shadow: 0 0 16px var(--genre-color); }
+.genre-rpg .game-card.featured { border-color: var(--genre-color); }
+.genre-rpg .game-card.featured::before { background: var(--genre-dim); }
+.genre-rpg .game-rank { color: var(--genre-color); }
+.genre-rpg .score-num { color: var(--genre-color); }
+.genre-rpg .game-card:hover { border-color: var(--genre-color); box-shadow: 0 0 24px var(--genre-glow); }
+.genre-rpg .game-tags span { border-color: rgba(123,47,190,0.35); color: var(--genre-color); }
+.genre-rpg .section-label { color: var(--genre-color); }
+.genre-rpg .genre-number { color: rgba(123,47,190,0.08); }
+.genre-rpg .back-btn:hover { color: var(--genre-color); border-color: var(--genre-color); }

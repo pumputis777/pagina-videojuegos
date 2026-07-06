@@ -1,0 +1,29 @@
+:root {
+    --genre-color: #1AFF8C;
+    --genre-glow: rgba(26, 255, 140, 0.2);
+    --genre-dim: rgba(26, 255, 140, 0.07);
+}
+
+.genre-terror .genre-title {
+    -webkit-text-stroke: 3px var(--genre-color);
+    color: transparent;
+    text-shadow: 0 0 40px rgba(26,255,140,0.4);
+    animation: flicker 4s infinite;
+}
+@keyframes flicker {
+    0%,95%,100% { opacity: 1; }
+    96% { opacity: 0.6; }
+    97% { opacity: 1; }
+    98% { opacity: 0.4; }
+    99% { opacity: 1; }
+}
+.genre-terror .genre-line { background: var(--genre-color); box-shadow: 0 0 16px var(--genre-color); }
+.genre-terror .game-card.featured { border-color: var(--genre-color); }
+.genre-terror .game-card.featured::before { background: var(--genre-dim); }
+.genre-terror .game-rank { color: var(--genre-color); }
+.genre-terror .score-num { color: var(--genre-color); }
+.genre-terror .game-card:hover { border-color: var(--genre-color); box-shadow: 0 0 24px var(--genre-glow); }
+.genre-terror .game-tags span { border-color: rgba(26,255,140,0.3); color: var(--genre-color); }
+.genre-terror .section-label { color: var(--genre-color); }
+.genre-terror .genre-number { color: rgba(26,255,140,0.06); }
+.genre-terror .back-btn:hover { color: var(--genre-color); border-color: var(--genre-color); }

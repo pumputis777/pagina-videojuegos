@@ -1,0 +1,21 @@
+:root {
+    --genre-color: #FF8C00;
+    --genre-glow: rgba(255, 140, 0, 0.25);
+    --genre-dim: rgba(255, 140, 0, 0.08);
+}
+
+.genre-aventura .genre-title {
+    -webkit-text-stroke: 3px var(--genre-color);
+    color: transparent;
+    text-shadow: 0 0 40px rgba(255,140,0,0.4);
+}
+.genre-aventura .genre-line { background: var(--genre-color); box-shadow: 0 0 16px var(--genre-color); }
+.genre-aventura .game-card.featured { border-color: var(--genre-color); }
+.genre-aventura .game-card.featured::before { background: var(--genre-dim); }
+.genre-aventura .game-rank { color: var(--genre-color); }
+.genre-aventura .score-num { color: var(--genre-color); }
+.genre-aventura .game-card:hover { border-color: var(--genre-color); box-shadow: 0 0 24px var(--genre-glow); }
+.genre-aventura .game-tags span { border-color: rgba(255,140,0,0.3); color: var(--genre-color); }
+.genre-aventura .section-label { color: var(--genre-color); }
+.genre-aventura .genre-number { color: rgba(255,140,0,0.07); }
+.genre-aventura .back-btn:hover { color: var(--genre-color); border-color: var(--genre-color); }

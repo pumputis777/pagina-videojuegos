@@ -1,0 +1,21 @@
+:root {
+    --genre-color: #00F5FF;
+    --genre-glow: rgba(0, 245, 255, 0.22);
+    --genre-dim: rgba(0, 245, 255, 0.07);
+}
+
+.genre-deportes .genre-title {
+    -webkit-text-stroke: 3px var(--genre-color);
+    color: transparent;
+    text-shadow: 0 0 40px rgba(0,245,255,0.4);
+}
+.genre-deportes .genre-line { background: var(--genre-color); box-shadow: 0 0 16px var(--genre-color); }
+.genre-deportes .game-card.featured { border-color: var(--genre-color); }
+.genre-deportes .game-card.featured::before { background: var(--genre-dim); }
+.genre-deportes .game-rank { color: var(--genre-color); }
+.genre-deportes .score-num { color: var(--genre-color); }
+.genre-deportes .game-card:hover { border-color: var(--genre-color); box-shadow: 0 0 24px var(--genre-glow); }
+.genre-deportes .game-tags span { border-color: rgba(0,245,255,0.3); color: var(--genre-color); }
+.genre-deportes .section-label { color: var(--genre-color); }
+.genre-deportes .genre-number { color: rgba(0,245,255,0.06); }
+.genre-deportes .back-btn:hover { color: var(--genre-color); border-color: var(--genre-color); }

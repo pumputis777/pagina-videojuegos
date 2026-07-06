@@ -1,0 +1,21 @@
+:root {
+    --genre-color: #00FFB2;
+    --genre-glow: rgba(0, 255, 178, 0.22);
+    --genre-dim: rgba(0, 255, 178, 0.07);
+}
+
+.genre-metroidvania .genre-title {
+    -webkit-text-stroke: 3px var(--genre-color);
+    color: transparent;
+    text-shadow: 0 0 40px rgba(0,255,178,0.4);
+}
+.genre-metroidvania .genre-line { background: var(--genre-color); box-shadow: 0 0 16px var(--genre-color); }
+.genre-metroidvania .game-card.featured { border-color: var(--genre-color); }
+.genre-metroidvania .game-card.featured::before { background: var(--genre-dim); }
+.genre-metroidvania .game-rank { color: var(--genre-color); }
+.genre-metroidvania .score-num { color: var(--genre-color); }
+.genre-metroidvania .game-card:hover { border-color: var(--genre-color); box-shadow: 0 0 24px var(--genre-glow); }
+.genre-metroidvania .game-tags span { border-color: rgba(0,255,178,0.3); color: var(--genre-color); }
+.genre-metroidvania .section-label { color: var(--genre-color); }
+.genre-metroidvania .genre-number { color: rgba(0,255,178,0.06); }
+.genre-metroidvania .back-btn:hover { color: var(--genre-color); border-color: var(--genre-color); }

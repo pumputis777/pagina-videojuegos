@@ -1,0 +1,21 @@
+:root {
+    --genre-color: #FF2D55;
+    --genre-glow: rgba(255, 45, 85, 0.25);
+    --genre-dim: rgba(255, 45, 85, 0.1);
+}
+
+.genre-accion .genre-title {
+    -webkit-text-stroke: 3px var(--genre-color);
+    color: transparent;
+    text-shadow: 0 0 40px rgba(255,45,85,0.4);
+}
+.genre-accion .genre-line { background: var(--genre-color); box-shadow: 0 0 16px var(--genre-color); }
+.genre-accion .game-card.featured { border-color: var(--genre-color); }
+.genre-accion .game-card.featured::before { background: var(--genre-dim); }
+.genre-accion .game-rank { color: var(--genre-color); }
+.genre-accion .score-num { color: var(--genre-color); }
+.genre-accion .game-card:hover { border-color: var(--genre-color); box-shadow: 0 0 24px var(--genre-glow); }
+.genre-accion .game-tags span { border-color: rgba(255,45,85,0.35); color: var(--genre-color); }
+.genre-accion .section-label { color: var(--genre-color); }
+.genre-accion .genre-number { color: rgba(255,45,85,0.08); }
+.genre-accion .back-btn:hover { color: var(--genre-color); border-color: var(--genre-color); }

@@ -1,0 +1,21 @@
+:root {
+    --genre-color: #FF6EFF;
+    --genre-glow: rgba(255, 110, 255, 0.25);
+    --genre-dim: rgba(255, 110, 255, 0.08);
+}
+
+.genre-gacha .genre-title {
+    -webkit-text-stroke: 3px var(--genre-color);
+    color: transparent;
+    text-shadow: 0 0 40px rgba(255,110,255,0.45);
+}
+.genre-gacha .genre-line { background: var(--genre-color); box-shadow: 0 0 16px var(--genre-color); }
+.genre-gacha .game-card.featured { border-color: var(--genre-color); }
+.genre-gacha .game-card.featured::before { background: var(--genre-dim); }
+.genre-gacha .game-rank { color: var(--genre-color); }
+.genre-gacha .score-num { color: var(--genre-color); }
+.genre-gacha .game-card:hover { border-color: var(--genre-color); box-shadow: 0 0 24px var(--genre-glow); }
+.genre-gacha .game-tags span { border-color: rgba(255,110,255,0.3); color: var(--genre-color); }
+.genre-gacha .section-label { color: var(--genre-color); }
+.genre-gacha .genre-number { color: rgba(255,110,255,0.07); }
+.genre-gacha .back-btn:hover { color: var(--genre-color); border-color: var(--genre-color); }
